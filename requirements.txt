@@ -1,1 +1,6 @@
-streamlit>=1.35\nopencv-python-headless>=4.9\nPyMuPDF>=1.24\nnumpy>=1.26\npandas>=2.0\nPillow>=10.0\n
+streamlit
+opencv-python-headless
+PyMuPDF
+numpy
+pandas
+Pillow
